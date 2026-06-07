@@ -1,0 +1,7 @@
+from rest_framework import viewsets
+from .models import {{ app_name|capitalize }}
+from .serializers import {{ app_name|capitalize }}Serializer
+
+class {{ app_name|capitalize }}ViewSet(viewsets.ModelViewSet):
+    queryset = {{ app_name|capitalize }}.objects.all()
+    serializer_class = {{ app_name|capitalize }}Serializer

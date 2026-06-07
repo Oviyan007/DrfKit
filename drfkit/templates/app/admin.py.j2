@@ -1,0 +1,6 @@
+from django.contrib import admin
+from .models import {{ app_name|capitalize }}
+
+@admin.register({{ app_name|capitalize }})
+class {{ app_name|capitalize }}Admin(admin.ModelAdmin):
+    list_display = ('id',)  # Add your model fields here
